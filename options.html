@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FactCheck AI – Settings</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="options-body">
+  <div class="options-container">
+
+    <div class="options-header">
+      <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="20" fill="rgba(255,255,255,0.15)"/>
+        <circle cx="18" cy="18" r="9" stroke="white" stroke-width="2.5" fill="none"/>
+        <line x1="24.5" y1="24.5" x2="31" y2="31" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+        <polyline points="13,18 17,22 24,14" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </svg>
+      <div>
+        <h1>FactCheck AI Settings</h1>
+        <p>Configure your Anthropic API key</p>
+      </div>
+    </div>
+
+    <div class="options-card">
+      <h2>Anthropic API Key</h2>
+      <p class="card-desc">
+        Your API key is stored locally in your browser and never sent anywhere except directly to the Anthropic API.
+      </p>
+      <label for="apiKeyInput">API KEY</label>
+      <div class="key-input-row">
+        <input
+          type="password"
+          id="apiKeyInput"
+          class="key-input"
+          placeholder="sk-ant-api03-..."
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button class="save-btn" id="saveBtn">Save</button>
+      </div>
+      <div class="status-msg" id="statusMsg"></div>
+    </div>
+
+    <div class="options-card">
+      <h2>How to get an API key</h2>
+      <p class="card-desc">Follow these steps to obtain your free Anthropic API key:</p>
+      <div class="info-box">
+        1. Go to <strong>console.anthropic.com</strong> and create an account.<br>
+        2. Navigate to <strong>API Keys</strong> in the dashboard.<br>
+        3. Click <strong>Create Key</strong>, copy the key, and paste it above.<br><br>
+        The extension uses the <strong>Claude claude-sonnet-4-6</strong> model for accurate fact-checking.
+        Standard Anthropic API pricing applies per analysis.
+      </div>
+    </div>
+
+    <div class="options-card">
+      <h2>About FactCheck AI</h2>
+      <p class="card-desc">
+        FactCheck AI analyzes news articles and text using Claude AI to detect misinformation,
+        emotional manipulation, and credibility signals. Results are AI-generated — always
+        cross-reference with trusted news sources for important stories.
+      </p>
+    </div>
+
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>
